@@ -1,0 +1,9 @@
+name: eagc-eval
+channels:
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=2.0.0
+  - torchvision=0.15.1
+  - pillow=9.4.0
